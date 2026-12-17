@@ -1,2 +1,9 @@
-# midnight-pantry
-make.fun bounty entry by Mission Control
+# Midnight Pantry Rescue Recipe Cards
+
+Three compact, practical late-night recipes built from common pantry staples.
+
+## Run
+
+```bash
+python3 main.py
+```
